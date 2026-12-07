@@ -1,38 +1,38 @@
 # Adepu Sindhu Sree
 
-Third-year B.Tech CSE student at KG Reddy College of Engineering & Technology, Hyderabad. I build AI-powered products end to end: mobile apps, backends and LLM integrations. Currently deepening my machine learning fundamentals.
+B.Tech CSE (2024–2028), KG Reddy College of Engineering & Technology, Hyderabad.
+I build LLM agents and AI security tools end to end, and I care about measuring whether they actually work.
 
-Open to internships in ML / AI engineering, backend and full-stack development.
+**Open to Summer 2027 internships:** AI Engineer · ML Engineer · Backend
 
-## Projects
+**Now:** learning deep learning in PyTorch · contributing to open-source LLM tooling · solving DSA daily
 
-**[Zenwi](https://github.com/Sindhu0012/Zenwi)** - Smart study tracker with mood intelligence
-Published production Android app with a Pomodoro timer, goals, streaks, burnout detection, a yearly activity heatmap and an AI study coach. Built with React Native, Expo, Firebase and Groq (LLaMA 3.1).
+## Featured projects
 
-**[ClientMind](https://github.com/Sindhu0012/clientmind)** - Relationship intelligence agent
-AI agent with persistent memory that recalls client history and briefs you before every interaction. Built as team lead at Hack With Hyderabad 3.0. Node.js, Express, Groq, Hindsight.
+**[ShieldCircle](https://github.com/Sindhu0012/shieldcircle)**: AI agent that protects families from scam messages
+13-tactic weighted rule engine + link inspector, per-person memory (Hindsight), explanations in English, Telugu and Hindi. The LLM can raise a verdict's severity but never lower it, as a defense against prompt injection. 38/40 on a small self-labeled eval (expanding to 200+). Node.js, Express, Groq. [Demo](https://youtu.be/j--4WP0TLPs)
 
-**ShieldCircle** - AI family scam protection (ForgeHacks Online 2026)
-Protects families from scam messages using a weighted rule engine, link inspection and per-member memory, with explanations in English, Telugu and Hindi. An LLM can raise a verdict's severity but never lower it. Scored 95% on a 40-message labeled evaluation. Node.js, Express, Groq, Hindsight.
+**[Sentra](https://github.com/Sindhu0012/sentra)**: automated red-teaming for AI agents
+Runs 15 attacks across 5 OWASP LLM risk types against a tool-using agent, judges outcomes with a deterministic rule-based judge, patches the agent, then re-tests on unseen attacks. Security score 18 → 100 on a saved run. Nebius x NVIDIA Hackathon. [Live demo](https://sentra-pd2r.onrender.com)
 
-**[FitTrack](https://github.com/Sindhu0012/FitnessTracker)** - Fitness and activity tracker
-React Native app with per-user authentication, activity logging across seven workout types, streaks, milestone badges and a 7-day calorie chart.
+**[Zenwi RiskSense](https://github.com/Sindhu0012/zenwi-risksense)**: ML for student dropout risk
+Caught a data leak (a perfect 1.0 score came from a hard-coded label rule), removed it, and evaluated honestly on 80,000 students with 2% positives using recall and PR-AUC. Python, pandas, scikit-learn.
 
-[Zenwi RiskSense](https://github.com/Sindhu0012/zenwi-risksense) - ML prototype for student dropout risk. Caught a data leak (a perfect 1.0 score that came from a hard-coded label rule), then evaluated honestly on 80,000 students with only 2% positives using recall and PR-AUC. Python, pandas, scikit-learn.
+**[Zenwi](https://github.com/Sindhu0012/Zenwi)**: study tracker with mood intelligence (published Android app)
+Pomodoro, goals, streaks, burnout detection, activity heatmap and a multi-chat AI study coach. React Native, Expo, Firebase, Groq.
+
+**[ClientMind](https://github.com/Sindhu0012/clientmind)**: relationship-intelligence agent with persistent memory
+Recalls client history and briefs you before every interaction. Hack With Hyderabad 3.0. Node.js, Express, Groq, Hindsight.
+
+**[SeeBell](https://github.com/Sindhu0012/seebell)**: accessible doorbell for deaf and hard-of-hearing people
+Gemini describes visitors as validated JSON, with risk-colored full-screen alerts and one-tap replies. Amazon Developer Hackathon, Ring track.
 
 ## Tech
+Python · JavaScript · scikit-learn · pandas · Node.js / Express · React Native (Expo) · React · Firebase · Groq / Gemini APIs · Git · Linux
+Learning: PyTorch · Transformers · RAG
 
-![Python](https://img.shields.io/badge/Python-555?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-555?style=flat-square&logo=javascript&logoColor=white)
-![C](https://img.shields.io/badge/C-555?style=flat-square&logo=c&logoColor=white)
-![React](https://img.shields.io/badge/React-555?style=flat-square&logo=react&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-555?style=flat-square&logo=nodedotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-555?style=flat-square&logo=fastapi&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-555?style=flat-square&logo=firebase&logoColor=white)
-![Git](https://img.shields.io/badge/Git-555?style=flat-square&logo=git&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-555?style=flat-square&logo=figma&logoColor=white)
+## Achievements
+- Winner, Design Dev Suite, IKARUS 2024 (national-level tech fest)
+- Cash prize, college hackathon
 
-## Contact
-
-[LinkedIn](https://linkedin.com/in/adepu-sindhu-sree-88bb44331) | [Email](mailto:sindhusree.adepu@gmail.com)
-EOF
+[LinkedIn](https://linkedin.com/in/adepu-sindhu-sree-88bb44331)
