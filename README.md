@@ -1,38 +1,37 @@
-# Adepu Sindhu Sree
+# Hi, I'm Sindhu 👋
 
-B.Tech CSE (2024–2028), KG Reddy College of Engineering & Technology, Hyderabad.
-I build LLM agents and AI security tools end to end, and I care about measuring whether they actually work.
+**AI Engineer in training** · B.Tech CSE '28 · KG Reddy College of Engineering & Technology, Hyderabad
 
-**Open to Summer 2027 internships:** AI Engineer · ML Engineer · Backend
+I build LLM agents and AI security tools, and I measure whether they actually work.
 
-**Now:** learning deep learning in PyTorch · contributing to open-source LLM tooling · solving DSA daily
+🎯 **Open to Summer 2027 internships:** AI Engineer · ML Engineer · Backend
 
-## Featured projects
+---
 
-**[ShieldCircle](https://github.com/Sindhu0012/shieldcircle)**: AI agent that protects families from scam messages
-13-tactic weighted rule engine + link inspector, per-person memory (Hindsight), explanations in English, Telugu and Hindi. The LLM can raise a verdict's severity but never lower it, as a defense against prompt injection. 38/40 on a small self-labeled eval (expanding to 200+). Node.js, Express, Groq. [Demo](https://youtu.be/j--4WP0TLPs)
+### 🛠 What I've built
 
-**[Sentra](https://github.com/Sindhu0012/sentra)**: automated red-teaming for AI agents
-Runs 15 attacks across 5 OWASP LLM risk types against a tool-using agent, judges outcomes with a deterministic rule-based judge, patches the agent, then re-tests on unseen attacks. Security score 18 → 100 on a saved run. Nebius x NVIDIA Hackathon. [Live demo](https://sentra-pd2r.onrender.com)
+| Project | What it does | Proof |
+|---|---|---|
+| **[Sentra](https://github.com/Sindhu0012/sentra)** | Red-teams AI agents: 15 attacks across 5 OWASP LLM risks, auto-patches, re-tests on unseen attacks | Security score **18 → 100** · Nebius × NVIDIA Hackathon · [Demo](https://sentra-pd2r.onrender.com) |
+| **[ShieldCircle](https://github.com/Sindhu0012/shieldcircle)** | Flags scam messages for families and explains them in English, Telugu and Hindi | **38/40** on a labeled eval · LLM can raise risk, never lower it · [Demo](https://youtu.be/j--4WP0TLPs) |
+| **[Zenwi RiskSense](https://github.com/Sindhu0012/zenwi-risksense)** | Predicts student dropout risk for 80,000 students (only 2% drop out) | Caught a data leak behind a fake 1.0 score · evaluated with recall and PR-AUC |
+| **[Zenwi](https://github.com/Sindhu0012/Zenwi)** | Study tracker with burnout detection and an AI study coach | **Published Android app** |
 
-**[Zenwi RiskSense](https://github.com/Sindhu0012/zenwi-risksense)**: ML for student dropout risk
-Caught a data leak (a perfect 1.0 score came from a hard-coded label rule), removed it, and evaluated honestly on 80,000 students with 2% positives using recall and PR-AUC. Python, pandas, scikit-learn.
+**Also:** [ClientMind](https://github.com/Sindhu0012/clientmind) (memory agent, Hack With Hyderabad 3.0) · [SeeBell](https://github.com/Sindhu0012/seebell) (doorbell for deaf users, Amazon Ring track)
 
-**[Zenwi](https://github.com/Sindhu0012/Zenwi)**: study tracker with mood intelligence (published Android app)
-Pomodoro, goals, streaks, burnout detection, activity heatmap and a multi-chat AI study coach. React Native, Expo, Firebase, Groq.
+---
 
-**[ClientMind](https://github.com/Sindhu0012/clientmind)**: relationship-intelligence agent with persistent memory
-Recalls client history and briefs you before every interaction. Hack With Hyderabad 3.0. Node.js, Express, Groq, Hindsight.
+### 🧭 How I build
+- **Eval before claims:** every project has a number I can defend.
+- **Safety by design:** the model never gets the last word on what's safe.
 
-**[SeeBell](https://github.com/Sindhu0012/seebell)**: accessible doorbell for deaf and hard-of-hearing people
-Gemini describes visitors as validated JSON, with risk-colored full-screen alerts and one-tap replies. Amazon Developer Hackathon, Ring track.
+### ⚙️ Stack
+Python · scikit-learn · pandas · Node.js / Express · React Native · Groq / Gemini · Git · Linux
+**Learning:** PyTorch · Transformers · RAG
 
-## Tech
-Python · JavaScript · scikit-learn · pandas · Node.js / Express · React Native (Expo) · React · Firebase · Groq / Gemini APIs · Git · Linux
-Learning: PyTorch · Transformers · RAG
+### 🌱 Now
+Deep learning in PyTorch · first open-source contributions in progress · DSA daily
 
-## Achievements
-- Winner, Design Dev Suite, IKARUS 2024 (national-level tech fest)
-- Cash prize, college hackathon
+🏆 Winner, Design Dev Suite, IKARUS 2024 (national-level tech fest)
 
 [LinkedIn](https://linkedin.com/in/adepu-sindhu-sree-88bb44331)
